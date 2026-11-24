@@ -1,0 +1,74 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, sans-serif;
+}
+
+body{
+background:#f5f5f5;
+}
+
+header{
+background:#111827;
+padding:20px;
+text-align:center;
+width: 100% auto;
+}
+
+header h1{
+color:white;
+margin-bottom:10px;
+}
+
+nav{
+display:flex;
+justify-content:center;
+gap:20px;
+flex-wrap:wrap;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+font-weight:bold;
+}
+.hero {
+    background:
+        linear-gradient(
+            rgba(0,0,0,0.6),
+            rgba(0,0,0,0.6)
+        ),
+        url("../img/sujeto.jpg");
+
+    background-size: cover;
+    background-position: center;
+    height: 80vh;
+    display: flex;
+    align-items: center;
+}
+.hero-overlay{
+    padding: 20px;
+    color:#F1F5F9;
+    margin-left: 5%;
+}
+.hero-overlay .rojo{
+    color: #E63946;
+    font-weight: bold;
+}
+.btn-hero{
+    text-decoration: none;
+    color: white;
+    background-color:red;
+    padding: 5%;
+    font-weight: bold;
+    border-radius: 10px;
+    margin-top: 10%;
+}
+.descripcion{
+    margin-bottom: 10%;
+}
+
+
+
+

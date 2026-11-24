@@ -1,0 +1,57 @@
+section{
+    padding: 60px 20px;
+    background: #f5f7fa;
+}
+
+section h2{
+    text-align: center;
+    font-size: 2rem;
+    color: #1D3557;
+    margin-bottom: 30px;
+}
+
+
+
+#formMoto{
+    max-width: 600px;
+    margin: 0 auto;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow:
+    0 10px 30px rgba(0,0,0,0.1);
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+
+#formMoto input,
+#formMoto textarea{
+    width: 100%;
+    padding: 15px;
+    border: 2px solid #e5e7eb;
+    border-radius: 12px;
+    font-size: 1rem;
+
+}
+
+
+
+
+#formMoto button{
+    background: #E63946;
+    color: white;
+    border: none;
+    padding: 15px;
+    border-radius: 12px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: .3s;
+}
+
+#formMoto button:hover{
+    background: #C1121F;
+    transform: translateY(-2px);
+}
