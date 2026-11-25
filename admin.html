@@ -4,8 +4,61 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
+    <script src="js/admin.js" defer></script>
+    <script src="js/motos.js" defer></script>
+    <script src="js/main.js" defer></script>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/admin.css">
+
 </head>
 <body>
-    holaaaaaaa
+    <header>
+        <h1>🏍️ MotoMarket</h1>
+        
+        <nav>
+            <a href="index.html">Regresar al inicio</a>
+        </nav>
+    </header>
+    <section class="principal">
+        <div class="tarjetas" id="tarjetas">
+            <h3>Publicar Moto</h3>
+
+            <form id="formAdmin" class="formAdmin">
+
+
+                <input type="text"  id="marca" placeholder="Marca" required>
+
+                <input type="text" id="modelo" placeholder="Modelo" required>
+
+                <input type="text" id="kilometraje" placeholder="kilometraje" required>
+
+                <input type="number" id="precio" placeholder="Precio">
+
+                <textarea id="descripcion" placeholder="Descripción"></textarea>
+
+                <button type="submit" id="submit">
+                    Agregar moto
+                </button>
+
+            </form>
+
+        </div>
+        <div class="color-header">
+            <h3>Eliminar moto</h3>
+            <form id="formEliminar" class="formAdmin">
+
+                <input type="number" id="ubicStorage" placeholder="Ubicacion en storage" required>
+
+                <button type="submit" id="boton-eliminar">
+                    Eliminar
+                </button>
+            </form>
+        </div>
+        <div  class="contacto">
+            holaaaaaa
+            
+        </div>
+
+    </section>
 </body>
 </html>

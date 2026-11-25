@@ -1,0 +1,87 @@
+.principal{
+    padding: 0;
+    margin: 0;
+    display: grid;
+    grid-template-columns:  1fr;
+    height: 60vh;
+    gap: calc(5px);
+}
+.principal .tarjetas{
+    background-color: rgb(41, 63, 41);
+    grid-row: 1/3;
+    text-align: center;
+    color: white;
+
+
+}
+.principal .color-header{
+    background-color: rgb(66, 48, 97);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    color: red;
+}
+.principal .contacto{
+    background-color: green;
+}
+
+
+
+.formAdmin{
+    max-width: 100%;
+    margin: 12px;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow:
+    0 10px 30px rgba(0,0,0,0.1);
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+
+.formAdmin input,
+.formAdmin textarea{
+    width: 100%;
+    padding: 15px;
+    border: 2px solid #e5e7eb;
+    border-radius: 12px;
+    font-size: 1rem;
+
+}
+
+
+
+
+.formAdmin button{
+    background: #E63946;
+    color: white;
+    border: none;
+    padding: 15px;
+    border-radius: 12px;
+    font-size: 1rem;
+    font-weight: bold;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.formAdmin button:hover{
+    background: #C1121F;
+    transform: translateY(-2px);
+}
+
+
+
+
+
+
+
+@media(min-width:768px){
+
+.principal{
+grid-template-columns:
+2fr 1fr;
+}
+}
