@@ -4,13 +4,12 @@ const formEliminar = document.getElementById("formEliminar")
 
 function mostrarMotos() {
   if (!contenedorMotos) return;
-  contenedorMotos.innerHTML = "";
   let motos = JSON.parse(localStorage.getItem("motos")) || [];
   
   motos.forEach(function(moto) {
     const tarjeta = document.createElement('section');
     tarjeta.classList.add("tarjeta-moto");
-    tarjeta.innerHTML ="<img src='" + moto.foto + "'>" +"<h3>" + moto.marca + " " + moto.modelo + "</h3><p>$" + moto.precio + " - " + moto.kilometraje + " km</p><p>" + moto.descripcion + "</p>";
+    tarjeta.innerHTML ="<div class='div-img'><img src='" + moto.foto + "'></div>" +"<div class='texto-tarjeta'> <div class='marca-modelo'><h3>" + moto.marca + " " + moto.modelo + "</h3></div><div class='precio-kilometraje'><p><strong style='color: white'>$</strong>" + moto.precio + " <strong style='color: white'>-</strong> " + moto.kilometraje + " <strong style='color: white'>km</strong></p></div><div class='descripcion'><p>" + moto.descripcion + "</p></div></div>";
     contenedorMotos.appendChild(tarjeta);
   });
 }
