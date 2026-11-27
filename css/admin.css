@@ -3,8 +3,9 @@
     margin: 0;
     display: grid;
     grid-template-columns:  1fr;
-    height: 60vh;
+    height: auto;
     gap: calc(5px);
+    padding-bottom: 100%;
 }
 .principal .tarjetas{
     background-color: rgb(41, 63, 41);

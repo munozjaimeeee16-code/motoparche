@@ -1,0 +1,90 @@
+body{
+    background: #5a5a5a;
+}
+.catalogo-motos{
+    margin: 0;
+    padding: 0;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 2%;
+    padding-bottom: 100%;
+    margin: 2%;
+
+}
+.tarjeta-moto{
+    width: 100% auto;
+    background: white;
+    border: solid 1px gray;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+    transition: transform 0.3s;
+    font-family: Arial, sans-serif;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+.tarjeta-moto img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.texto-tarjeta{
+    width: 100%;
+    background-color: #111827;
+    height: 100px;
+    overflow: hidden;
+    white-space: normal;
+    overflow-wrap: break-word;
+    word-break: break-word;
+    padding: 10px;
+}
+.descripcion{
+    color: red;
+}
+
+.texto-tarjeta .marca-modelo{
+    color: white;
+}
+.texto-tarjeta .precio-kilometraje{
+    color: #FF8C42;
+    font-weight: bold;
+    border-bottom: solid 1px white;
+    padding-bottom: 3px;
+    margin-bottom: 3px;
+}
+.texto-tarjeta .descripcion{
+    color: #EDEDED;
+    font-size: 14px;
+}
+.div-img{
+    height: 200px;
+    overflow: hidden;
+
+}
+.tarjeta-moto:hover {
+  transform: scale(1.05);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.3);
+}
+
+
+
+
+
+
+@media(min-width: 768px){
+
+.catalogo-motos{
+grid-template-columns:
+1fr 1fr 1fr;
+}
+}
+@media(min-width:1024px){
+
+.catalogo-motos{
+grid-template-columns:
+repeat(4,1fr);
+}
+
+}
