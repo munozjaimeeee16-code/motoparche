@@ -1,5 +1,5 @@
-const contenedor = document.getElementById("catalogo-motos");
-
+const todasMotos = document.getElementById("catalogo-motos");
+const catalogoDestacadas = document.getElementById("catalogoDestacadas");
 const motosIniciales = [
   {
     foto: "https://grupouma.com/colombia/wp-content/uploads/sites/2/2025/09/grupo-uma-pulsar-ns-200-fi-abs-sc-gris-onix-form.webp",
@@ -67,10 +67,36 @@ const motosIniciales = [
   }
 ];
 
-motosIniciales.forEach(function(moto) {
-    const tarjeta = document.createElement('section');
-    tarjeta.classList.add("tarjeta-moto");
-    tarjeta.innerHTML ="<div class='div-img'><img src='" + moto.foto + "'></div>" +"<div class='texto-tarjeta'> <div class='marca-modelo'><h3>" + moto.marca + " " + moto.modelo + "</h3></div><div class='precio-kilometraje'><p><strong style='color: white'>$</strong>" + moto.precio + " <strong style='color: white'>-</strong> " + moto.kilometraje + " <strong style='color: white'>km</strong></p></div><div class='descripcion'><p>" + moto.descripcion + "</p></div></div>";
 
-    contenedor.appendChild(tarjeta);
-  });
+if (todasMotos){
+    motosIniciales.forEach(function(moto) {
+        const tarjeta = document.createElement('section');
+        tarjeta.classList.add("tarjeta-moto");
+        tarjeta.innerHTML ="<div class='div-img'><img src='" + moto.foto + "'></div>" +"<div class='texto-tarjeta'> <div class='marca-modelo'><h3>" + moto.marca + " " + moto.modelo + "</h3></div><div class='precio-kilometraje'><p><strong style='color: white'>$</strong>" + moto.precio + " <strong style='color: white'>-</strong> " + moto.kilometraje + " <strong style='color: white'>km</strong></p></div><div class='btn-detalle'>Ver detalle</div></div>";
+        todasMotos.appendChild(tarjeta);
+        tarjeta.addEventListener('click', function(){
+        window.location.href = `detalles.html?foto=${moto.foto}&marca=${moto.marca}&modelo=${moto.modelo}&kilometraje=${moto.kilometraje}&precio=${moto.precio}&descripcion=${moto.descripcion}`;
+
+        });
+
+
+
+        return tarjeta;
+    });
+}else{
+
+        const tresPrimeras = motosIniciales.slice(0, 4);
+
+        tresPrimeras.forEach(function(moto) {
+        const tarjeta = document.createElement('section');
+        tarjeta.classList.add("tarjeta-moto");
+        tarjeta.innerHTML ="<div class='div-img'><img src='" + moto.foto + "'></div>" +"<div class='texto-tarjeta'> <div class='marca-modelo'><h3>" + moto.marca + " " + moto.modelo + "</h3></div><div class='precio-kilometraje'><p><strong style='color: white'>$</strong>" + moto.precio + " <strong style='color: white'>-</strong> " + moto.kilometraje + " <strong style='color: white'>km</strong></p></div><div class='btn-detalle'>Ver detalle</div></div>";
+        catalogoDestacadas.appendChild(tarjeta);
+        tarjeta.addEventListener('click', function(){
+        window.location.href = `detalles.html?foto=${moto.foto}&marca=${moto.marca}&modelo=${moto.modelo}&kilometraje=${moto.kilometraje}&precio=${moto.precio}&descripcion=${moto.descripcion}`;
+        });
+        return tarjeta;
+    });
+}
+
+

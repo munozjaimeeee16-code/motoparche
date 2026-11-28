@@ -5,20 +5,53 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
     <link rel="stylesheet" href="css/style.css">
-    <script src="js/main.js"></script>
-    <script src="js/motos.js"></script>
+    <link rel="stylesheet" href="css/vender.css">
+    <script src="js/vender.js" defer></script>
 </head>
 <body>
     <header>
-        <h1>🏍️ MotoMarket</h1>
-        
-        <nav>
-            <a href="index.html">Inicio</a>
-            <a href="catalogo.html">Catálogo</a>
-            <a href="vender.html">Vender Moto</a>
-            <a href="contacto.html">Contacto</a>
-            <a href="sesion-admin.html">Admin</a>
-        </nav>
+        <div class="img-logo">
+            <img src="img/logo.jpeg" alt="logo">
+            <div class="texto-logo">
+                <h2 style="color: red; border-bottom: solid 2px red; font-weight: bold;" class="h2-moto">MOTO</h3>
+                <h2 style="color: white;">PARCHE</h3>
+            </div>
+        </div>
+        <div class="medio">
+            <h1 style="color: red;">Moto<span style="color: white;">Parche</span></h1>
+            <nav>
+                <a href="index.html">Inicio</a>
+                <a href="catalogo.html">Catálogo</a>
+                <a href="vender.html">Vender Moto</a>
+                <a href="contacto.html">Contacto</a>
+                <a href="sesion-admin.html">Admin</a>
+            </nav>
+        </div>
     </header>
+    <main>
+        <section class="vender-principal">
+                <div style="display: flex; justify-content: center; flex-direction: column; align-items: center; font-weight: bold; margin: 15px; color: white;">
+                    <h3 style="border-bottom: solid 2px red;">VENDE TU MOTO</h3>
+                </div>
+                <form id="formVender" class="formVender">
+
+                    <input type="text"  id="marca" placeholder="Marca" required>
+
+                    <input type="text" id="modelo" placeholder="Modelo" required>
+
+                    <input type="text" id="kilometraje" placeholder="kilometraje" required>
+
+                    <button type="submit" class="det-pedir" id="pedir" onclick="whapp()">
+                        <h3>Consultar <img src="img/wtt.jpg" alt=""></h3>
+                    </button>
+                    
+
+                </form>
+
+        </section>
+    </main>
+    <footer class="footer"> 
+        <p>© 2026 MotoParche // todos los derechos reservados <br> · Hecho por Jaime Muñoz</p> 
+    </footer> 
 </body>
 </html>

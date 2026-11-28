@@ -1,0 +1,102 @@
+body{
+    background: #5a5a5a;
+}
+.principal-detalle{
+    height: 100%;
+    display: grid;
+    grid-template-columns: 1fr ;
+    gap: 10px;
+    margin: 2%;
+    border-radius: 10px;
+}
+.seccion1-detalle{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background:#111827;
+    width: 100%;
+    height: 27rem;
+    border-radius: 10px;
+    overflow: hidden;
+}
+.seccion1-detalle .foto-detalle{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    height: 100%;
+    background-color: white;
+    overflow: hidden;
+    border-radius: 10px 10px 0px 0px;
+    
+}
+.seccion1-detalle .foto-detalle img{
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+.seccion2-detalle {
+    background:#111827;
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    height: 27rem;
+    color: rgb(255, 255, 255);
+    border-radius: 10px;
+    padding: 20px;
+    position: relative;
+
+}
+.scooter-text{
+    background-color: black;
+    padding: 2px;
+    width: 50%;
+    border-radius: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border: solid 2px rgb(223, 0, 0);
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+.especificaciones-detalle{
+    border-bottom: solid 1px white;
+    margin-bottom: 5px;
+}
+.especificaciones-detalle #precio-detalle{
+    color: green;
+
+}
+.det-pedir{
+    background-color: rgb(37, 211, 102);
+    padding: 10px;
+    border-radius: 10px;
+    width: 50%;
+    border: solid 2px white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    position: absolute;
+    bottom: 10px;
+    left: 25%;
+    transition: transform 0.3s;
+}
+.det-pedir:hover{
+transform: scale(1.05);
+  border-color: #ffcc00;
+}
+.det-pedir img{
+    width: 20px;
+    height: 20px;
+    object-fit: contain;
+    border-radius: 100px;
+}
+
+@media(min-width: 768px){
+
+.principal-detalle{
+    grid-template-columns: 2fr 1fr;
+}
+}

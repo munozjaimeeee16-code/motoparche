@@ -5,20 +5,68 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Document</title>
     <link rel="stylesheet" href="css/style.css">
-    <script src="js/main.js"></script>
-    <script src="js/motos.js"></script>
+    <link rel="stylesheet" href="css/contacto.css">
 </head>
 <body>
     <header>
-        <h1>🏍️ MotoMarket</h1>
-        
-        <nav>
-            <a href="index.html">Inicio</a>
-            <a href="catalogo.html">Catálogo</a>
-            <a href="vender.html">Vender Moto</a>
-            <a href="contacto.html">Contacto</a>
-            <a href="sesion-admin.html">Admin</a>
-        </nav>
+        <div class="img-logo">
+            <img src="img/logo.jpeg" alt="logo">
+            <div class="texto-logo">
+                <h2 style="color: red; border-bottom: solid 2px red; font-weight: bold;" class="h2-moto">MOTO</h3>
+                <h2 style="color: white;">PARCHE</h3>
+            </div>
+        </div>
+        <div class="medio">
+            <h1 style="color: red;">Moto<span style="color: white;">Parche</span></h1>
+            <nav>
+                <a href="index.html">Inicio</a>
+                <a href="catalogo.html">Catálogo</a>
+                <a href="vender.html">Vender Moto</a>
+                <a href="contacto.html">Contacto</a>
+                <a href="sesion-admin.html">Admin</a>
+            </nav>
+        </div>
     </header>
+    <main>
+        <section class="contacto">
+            <h2 style="font-weight: bold; color: white; margin-bottom: 100px;"><span style="border-bottom: solid 2px red; ">CONTACTANOS</span></h2>
+            <!-- <p class="contacto-sub" style="color: red;">¿Quieres comprar o vender tu moto? Escríbenos, respondemos rápido.</p> -->
+
+            <div class="contacto-grid">
+                <a class="contacto-card" href="https://wa.me/573136863341?text=Hola,%20quiero%20informaci%C3%B3n%20sobre%20las%20motos" target="_blank">
+                    <i class="fa-brands fa-whatsapp"></i>
+                    <h3>WhatsApp</h3>
+                    <p>313 686 3341</p>
+                    <span>Chatear ahora →</span>
+                </a>
+
+
+                <a class="contacto-card" href="tel:+573136863341">
+                    <i class="fa-solid fa-phone"></i>
+                    <h3>Llámanos</h3>
+                    <p>313 686 3341</p>
+                    <span>Llamar ahora →</span>
+                </a>
+
+                <a class="contacto-card" href="https://www.google.com/maps/search/?api=1&query=Bogotá" target="_blank">
+                    <i class="fa-solid fa-location-dot"></i>
+                    <h3>Ubicación</h3>
+                    <p>Bogotá, Colombia</p>
+                    <span>Ver en mapa →</span>
+                </a>
+
+
+                <div class="contacto-card">
+                    <i class="fa-solid fa-clock"></i>
+                    <h3>Horario</h3>
+                    <p>Lun - Sáb: 8am a 6pm</p>
+                    <span>Dom: Cerrado</span>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer class="footer"> 
+        <p>© 2026 MotoParche // todos los derechos reservados <br> · Hecho por Jaime Muñoz</p> 
+    </footer> 
 </body>
 </html>

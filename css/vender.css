@@ -1,0 +1,56 @@
+
+body{
+    background-image: url("../img/fondo-moto.png");
+
+}
+.vender-principal{
+    background-color: rgba(255, 255, 255, 0);
+    height: 100%;
+}
+.formVender{
+    max-width: 600px;
+    margin: 0 auto;
+    background: #ffffff;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow:
+    0 10px 30px rgba(0,0,0,0.1);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+}
+
+
+.formVender input,
+.formVender textarea{
+    width: 100%;
+    padding: 15px;
+    border: 2px solid #e5e7eb;
+    border-radius: 12px;
+    font-size: 1rem;
+
+}
+.det-pedir{
+    background-color: rgb(37, 211, 102);
+    padding: 10px;
+    border-radius: 10px;
+    width: 50%;
+    border: solid 2px white;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    transition: transform 0.3s;
+    color: white;
+}
+.det-pedir:hover{
+transform: scale(1.05);
+  border-color: #ffcc00;
+}
+.det-pedir img{
+    width: 20px;
+    height: 20px;
+    object-fit: contain;
+    border-radius: 100px;
+}

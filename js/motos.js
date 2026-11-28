@@ -9,8 +9,13 @@ function mostrarMotos() {
   motos.forEach(function(moto) {
     const tarjeta = document.createElement('section');
     tarjeta.classList.add("tarjeta-moto");
-    tarjeta.innerHTML ="<div class='div-img'><img src='" + moto.foto + "'></div>" +"<div class='texto-tarjeta'> <div class='marca-modelo'><h3>" + moto.marca + " " + moto.modelo + "</h3></div><div class='precio-kilometraje'><p><strong style='color: white'>$</strong>" + moto.precio + " <strong style='color: white'>-</strong> " + moto.kilometraje + " <strong style='color: white'>km</strong></p></div><div class='descripcion'><p>" + moto.descripcion + "</p></div></div>";
+    tarjeta.innerHTML ="<div class='div-img'><img src='" + moto.foto + "'></div>" +"<div class='texto-tarjeta'> <div class='marca-modelo'><h3>" + moto.marca + " " + moto.modelo + "</h3></div><div class='precio-kilometraje'><p><strong style='color: white'>$</strong>" + moto.precio + " <strong style='color: white'>-</strong> " + moto.kilometraje + " <strong style='color: white'>km</strong></p></div><div class='btn-detalle'>Ver detalle</div></div>";
     contenedorMotos.appendChild(tarjeta);
+
+    tarjeta.addEventListener('click', function(){
+    window.location.href = `detalles.html?foto=${moto.foto}&marca=${moto.marca}&modelo=${moto.modelo}&kilometraje=${moto.kilometraje}&precio=${moto.precio}&descripcion=${moto.descripcion}`;
+
+    });
   });
 }
 

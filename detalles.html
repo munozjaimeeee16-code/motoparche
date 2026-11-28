@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/detalles.css">
+    <script src="js/motos.js" defer></script>
+    <script src="js/detalle.js" defer></script>
+</head>
+<body>
+    <header>
+        <div class="img-logo">
+            <img src="img/logo.jpeg" alt="logo">
+            <div class="texto-logo">
+                <h2 style="color: red; border-bottom: solid 2px red; font-weight: bold;" class="h2-moto">MOTO</h3>
+                <h2 style="color: white;">PARCHE</h3>
+            </div>
+        </div>
+        <div class="medio">
+            <h1 style="color: red;">Moto<span style="color: white;">Parche</span></h1>
+            <nav>
+                <a href="index.html">Inicio</a>
+                <a href="catalogo.html">Catálogo</a>
+                <a href="vender.html">Vender Moto</a>
+                <a href="contacto.html">Contacto</a>
+                <a href="sesion-admin.html">Admin</a>
+            </nav>
+        </div>
+    </header>
+    <main>
+        <div class="principal-detalle" id="principal-detalle">
+            <section class="seccion1-detalle" id="seccion1-detalle">
+                <div id="foto-detalle" class="foto-detalle">
+                </div>
+                <div class="linea-imagenes">
+                    <div class="imagenes">
+                        <img src="img/modelo.jpg" alt="">
+                        <img src="img/foto2.jpg" alt="">
+                        <img src="img/foto3.jpg" alt="">
+                        <img src="img/foto4.jpg" alt="">
+                        <img src="img/foto5.jpg" alt="">
+                    </div>  
+                </div>
+            </section>
+            <section class="seccion2-detalle" id="section2-detalle">
+                <div class="detalles-moto">
+                    <div class="scooter-text">Scooter disponible</div>
+                    <div class="especificaciones-detalle">
+                        <h2 id="nombre-detalle"></h2>
+                        <div class="reseñas">⭐⭐⭐⭐⭐ <span style="font-size: 11px;">4.8 (124 reseñas)</span></div>
+                        <h2 id="precio-detalle"></h2>
+                    </div>
+                    <div class="especificaciones2-detalle">
+                        <p style="display: flex; justify-content: space-between;"><span>Marca:</span><span id="detalle_marca" style="font-weight: bold;"></span></p>
+                        <p style="display: flex; justify-content: space-between;"><span>Modelo:</span><span id="detalle_modelo" style="font-weight: bold;"></span></p>
+                        <p style="display: flex; justify-content: space-between;"><span>Kilometraje:</span><span id="detalle_kilometraje" style="font-weight: bold;"></span></p>
+                        <p style="display: flex; justify-content: space-between;"><span>Año:</span><span id="detalle_año" style="font-weight: bold;">2024</span></p>
+                        <p style="display: flex; justify-content: space-between;"><span>Ubicación:</span><span id="detalle_ubicacion" style="font-weight: bold;">Bogota, Colombia</span></p>
+                        <p style="margin-top: 15px;"><span style="font-size: 20px; font-weight: bold;">📄 Descripcion: <br></span><span id="detalle_descripcion" style="font-size: 14px;"></span></p>
+                    </div>
+                </div>
+                <div class="det-pedir" id="pedir" onclick="whapp()">
+                    <h3>Pedir <img src="img/wtt.jpg" alt=""></h3>
+                </div>
+
+            </section>
+        </div>
+    </main>
+    <footer class="footer"> 
+        <p>© 2026 MotoParche // todos los derechos reservados <br> · Hecho por Jaime Muñoz</p> 
+    </footer> 
+</body>
+</html>
